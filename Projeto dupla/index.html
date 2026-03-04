@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julia Costa e Silva| Biomédica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<header class="header">
+    <a href="#" class="logo">Julia Costa e Silva;</a>
+    <nav class="nav">
+        </nav>
+
+    <div class="lang-selector">
+        <button id="lang-br" class="lang-btn active-lang" data-lang="pt" title="Português">
+            <img src="bandeira-do-brasil.webp" alt="USA" width="25">
+        </button>
+        <span>|</span>
+        <button id="lang-en" class="lang-btn" data-lang="en" title="English">
+           <img src="bandeira reino unido.png" alt="USA" width="25"> 
+        </button>
+    </div>
+
+    <button id="mode-toggle" title="Alternar Modo Escuro/Claro">
+        <i class="fas fa-sun"></i> 
+    </button>
+</header>
+
+    <section id="home" class="hero">
+    <div class="hero-content">
+        <p class="greeting" data-key="heroGreeting">Olá, eu sou</p>
+        <h1 data-key="heroName">Julia Costa </h1>
+        <p class="bio" data-key="heroBio"> Biomédica apaixonada pela ciência da vida e Reprodução Assistida.
+            Especialista em Embriologia Clínica e diagnóstico laboratorial de alta precisão</p>
+        <a href="#projetos" class="btn primary-btn" data-key="heroButton">Ver Especialidades</a>
+        </div>
+    </section>
+
+    <section id="habilidades" class="skills section">
+        <h2>Minhas Habilidades</h2>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <p>Manipulação de Gametas e Embriões</p>
+                <div class="bar-container"><div class="bar" data-percent="95"></div></div>
+            </div>
+            <div class="skill-item">
+                <p>Técnicas de ICSI e FIV</p>
+                <div class="bar-container"><div class="bar" data-percent="85"></div></div>
+            </div>
+             <div class="skill-item">
+                <p>Criopreservação (Vitrificação)</p>
+                <div class="bar-container"><div class="bar" data-percent="90"></div></div>
+            </div>
+             <div class="skill-item">
+                <p>Análise Seminal Avançada</p>
+                <div class="bar-container"><div class="bar" data-percent="95"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="projects section">
+        <h2>Áreas de Atuação</h2>
+        <div class="projects-grid">
+
+            <div class="project-card" style="background-image: url('embriologia\ clinica.webp');">
+                <div class="project-overlay">
+                    <h3>Embriologia Clínica</h3>
+                    <p>Acompanhamento do desenvolvimento embrionário em laboratório,
+                        desde a fertilização até o estágio de blastocisto.</p>
+                </div>
+            </div>
+
+            <div class="project-card" style="background-image: url('genetica\ reprodutiva.webp');">
+                <div class="project-overlay">
+                    <h3>Andrologia</h3>
+                    <p>  Processamento seminal e testes de fragmentação de DNA
+                        espermático para otimização de resultados reprodutivos.</p>
+                </div>
+            </div>
+
+            <div class="project-card" style="background-image: url('andrologia.jpg');">
+                <div class="project-overlay">
+                    <h3>Genética Reprodutiva</h3>
+                    <p> Suporte técnico em biópsias embrionárias para testes genéticos
+                        pré-implantacionais (PGT-A/PGT-M)..</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact section">
+        <h2>Vamos conversar?</h2>
+        <p> Interessado em consultoria técnica ou colaboração em clínicas de
+            reprodução assistida?</p>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Seu Nome" required>
+            <input type="email" name="email" placeholder="Seu Email" required>
+            <textarea name="message" placeholder="Sua Mensagem" required></textarea>
+            <button type="submit" class="btn primary-btn">Enviar Mensagem</button>
+            <p id="form-message" class="message-feedback"></p>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Julia Costa e Silva. Biomédica Embriologista.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
